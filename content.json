@@ -1,0 +1,551 @@
+{
+  "meta": {
+    "eyebrow": "SANMAN · a decision simulation",
+    "title": "TWENTY",
+    "title2": "TWO YEARS",
+    "motif": "There is one person you won’t meet while building this house.",
+    "intro1": "You are building a single-storey house on a 30 × 40 ft site — about 1,200 sq ft — on the edge of the city, where there is no municipal sewer connection.",
+    "intro2": "Your construction budget is ₹20 lakh. You will make eight decisions. None of them looks like a decision about a sanitation worker.",
+    "intro3": "Twenty-two years later, someone will have to empty the septic tank you built.",
+    "question": "What will the house ask that person to do?",
+    "footnote": "~6 minutes · Based on field interviews with homeowners, masons, contractors, engineers and architects in Karnataka and Tamil Nadu.",
+    "cta": "Start building",
+    "banner": null
+  },
+  "howto": {
+    "title": "How to play",
+    "lines": [
+      "There is no obviously correct answer.",
+      "Every choice has a cost.",
+      "Every choice solves one problem and may create another.",
+      "Make the decision you would actually make."
+    ],
+    "cta": "Begin"
+  },
+  "budget": {
+    "total": 2000000,
+    "base": 1550000,
+    "label": "House budget"
+  },
+  "stages": [
+    {
+      "title": "How will you organise the build?",
+      "prompt": "You have to decide who will run the construction day to day. You can still bring in specialists when you need them. The question is: who holds the project together?",
+      "reallyAbout": "Who notices when nobody has thought through the septic tank?",
+      "why": null,
+      "options": [
+        {
+          "key": "A",
+          "label": "You + the maestri",
+          "cost": 210000,
+          "costNote": "₹35,000/mo × ~6 months",
+          "today": "You stay closely involved and avoid consultant fees.",
+          "later": "More decisions stay between you and the person building the house.",
+          "img": null,
+          "eff": {
+            "acc": 0
+          }
+        },
+        {
+          "key": "B",
+          "label": "Contractor-managed",
+          "cost": 200000,
+          "costNote": "7–15% of construction cost · ≈₹2.0L committed (10% of ₹20L)",
+          "today": "One person coordinates most of the work.",
+          "later": "You have less day-to-day control over individual construction decisions.",
+          "img": null,
+          "eff": {
+            "acc": 1
+          }
+        },
+        {
+          "key": "C",
+          "label": "Architect or engineer-led build",
+          "cost": 250000,
+          "costNote": "5–20% of construction cost · ≈₹2.5L committed (12.5% of ₹20L)",
+          "today": "More decisions are documented before construction.",
+          "later": "More professional fees, and more time before work starts.",
+          "img": null,
+          "eff": {
+            "acc": 2
+          }
+        }
+      ]
+    },
+    {
+      "title": "Where will the septic tank go?",
+      "prompt": "Your family wants it away from the kitchen and the children’s play area. You also have to weigh where the house sits, where the borewell is, the slope of the land, how wastewater will flow — and how a desludging vehicle or hose will eventually reach the tank.",
+      "reallyAbout": "Can the person who has to empty the tank actually reach it?",
+      "why": null,
+      "options": [
+        {
+          "key": "A",
+          "label": "Behind the house",
+          "cost": 0,
+          "costNote": null,
+          "today": "The tank disappears from view.",
+          "later": "Access is awkward, and the tank sits close to the kitchen wall.",
+          "img": null,
+          "eff": {
+            "a": 0
+          }
+        },
+        {
+          "key": "B",
+          "label": "Along the side of the house",
+          "cost": 0,
+          "costNote": null,
+          "today": "You give up part of the side yard.",
+          "later": "Future maintenance has a clearer route to the tank.",
+          "img": null,
+          "eff": {
+            "a": 1
+          }
+        },
+        {
+          "key": "C",
+          "label": "Along the access edge",
+          "cost": 0,
+          "costNote": null,
+          "today": "You lose some frontage and parking flexibility.",
+          "later": "Equipment can reach it, and the site drains away from the house.",
+          "img": null,
+          "eff": {
+            "a": 2
+          }
+        }
+      ]
+    },
+    {
+      "title": "What will you build underground?",
+      "prompt": "The mason gives you three options.",
+      "reallyAbout": "What happens to the waste before someone has to remove it?",
+      "why": "Septic-tank sizing depends on users, wastewater flow and cleaning interval; the design should be calculated rather than chosen by shape or price. CPHEEO on-site sanitation guidance references IS 2470 for these calculations.",
+      "options": [
+        {
+          "key": "A",
+          "label": "Precast rings",
+          "cost": 18000,
+          "costNote": null,
+          "today": "₹18,000, and done quickly.",
+          "later": "You are relying heavily on how the rings are joined, sealed and arranged.",
+          "img": null,
+          "eff": {
+            "m": 0,
+            "e": 0
+          }
+        },
+        {
+          "key": "B",
+          "label": "Single-compartment masonry tank",
+          "cost": 38000,
+          "costNote": null,
+          "today": "A familiar method at a middle price.",
+          "later": "Limited separation between settling solids and outgoing liquid.",
+          "img": null,
+          "eff": {
+            "m": 1,
+            "e": 0
+          }
+        },
+        {
+          "key": "C",
+          "label": "Two-compartment baffled tank",
+          "cost": 66000,
+          "costNote": null,
+          "today": "The most you will spend underground.",
+          "later": "Better separation, and a design that can be maintained more predictably.",
+          "img": null,
+          "eff": {
+            "m": 2,
+            "e": 1
+          }
+        }
+      ]
+    },
+    {
+      "title": "What will the person doing the maintenance be able to reach?",
+      "prompt": "The yard is nearly finished. The tiler asks how you want the septic-tank openings finished.",
+      "reallyAbout": "Are you designing the tank for the person who lives here — or the person who will eventually open it?",
+      "why": "IS 2470-based guidance specifies access openings for septic-tank compartments and removable covers.",
+      "options": [
+        {
+          "key": "A",
+          "label": "Hide everything under a flush slab",
+          "cost": 4000,
+          "costNote": null,
+          "today": "The cleanest-looking finish.",
+          "later": "Opening the tank later means breaking into the finished surface.",
+          "img": null,
+          "eff": {
+            "a": 0,
+            "m": 0,
+            "e": 0
+          }
+        },
+        {
+          "key": "B",
+          "label": "One small inspection opening",
+          "cost": 7000,
+          "costNote": null,
+          "today": "Almost invisible once the yard is finished.",
+          "later": "You can inspect and work through the opening, but access is limited.",
+          "img": null,
+          "eff": {
+            "a": 1,
+            "m": 1,
+            "e": 1
+          }
+        },
+        {
+          "key": "C",
+          "label": "Accessible openings over each chamber",
+          "cost": 15000,
+          "costNote": null,
+          "today": "The covers remain visible in the yard.",
+          "later": "The tank can be reached without breaking the yard apart.",
+          "img": null,
+          "eff": {
+            "a": 2,
+            "m": 2,
+            "e": 2
+          }
+        }
+      ]
+    },
+    {
+      "title": "The tank needs air. Where will it go?",
+      "prompt": "The tank produces gases as waste breaks down. Your builder says nobody wants a pipe sticking up, and offers to hide it.",
+      "reallyAbout": "Where do the gases go when someone opens the tank?",
+      "why": "IS 2470-based guidance specifies ventilation and mesh protection; the required height depends on the tank’s relationship to nearby buildings.",
+      "options": [
+        {
+          "key": "A",
+          "label": "No vent",
+          "cost": 0,
+          "costNote": null,
+          "today": "Nothing to see.",
+          "later": "Gases have no controlled route out of the tank.",
+          "img": null,
+          "eff": {
+            "e": 0
+          }
+        },
+        {
+          "key": "B",
+          "label": "Short hidden vent",
+          "cost": 2500,
+          "costNote": null,
+          "today": "The elevation stays clean.",
+          "later": "The vent may not clear the height needed to keep gases away from people.",
+          "img": null,
+          "eff": {
+            "e": 1
+          }
+        },
+        {
+          "key": "C",
+          "label": "Properly positioned vent with a mesh cap",
+          "cost": 5000,
+          "costNote": null,
+          "today": "One more visible pipe to accommodate.",
+          "later": "The tank has a designed route for ventilation.",
+          "img": null,
+          "eff": {
+            "e": 2
+          }
+        }
+      ]
+    },
+    {
+      "title": "Where will the liquid go after the tank?",
+      "prompt": "The septic tank is not the end of the system. The treated effluent has to go somewhere.",
+      "reallyAbout": "Where does the waste go after it leaves the tank?",
+      "why": "CPHEEO guidance identifies soak pits and dispersion systems as subsurface disposal options, depending on soil, groundwater and site conditions.",
+      "options": [
+        {
+          "key": "A",
+          "label": "Connect it to the storm drain",
+          "cost": 6000,
+          "costNote": null,
+          "today": "Cheap, simple, and what everyone nearby seems to do.",
+          "later": "Wastewater leaves the property through a system meant for rainwater.",
+          "img": null,
+          "eff": {
+            "m": 0
+          }
+        },
+        {
+          "key": "B",
+          "label": "Soak pit",
+          "cost": 24000,
+          "costNote": null,
+          "today": "A conventional onsite solution.",
+          "later": "Performance depends on soil, groundwater and site conditions.",
+          "img": null,
+          "eff": {
+            "m": 1
+          }
+        },
+        {
+          "key": "C",
+          "label": "Dispersion trench",
+          "cost": 36000,
+          "costNote": null,
+          "today": "More land taken and more construction.",
+          "later": "The effluent gets a larger area through which to disperse.",
+          "img": null,
+          "eff": {
+            "m": 2
+          }
+        }
+      ]
+    },
+    {
+      "title": "Who puts the septic tank on paper?",
+      "prompt": "The house is nearly complete. The drawing has a rectangle labelled ST. Nobody has written down exactly how it is to be built. You have one last opportunity.",
+      "reallyAbout": "If something is wrong twenty-two years later, is there a design decision anyone can point back to?",
+      "why": "Professional roles, registration and approval requirements vary by jurisdiction and building type; this simulation does not assume one universal ‘seal’ rule across Karnataka and Tamil Nadu.",
+      "options": [
+        {
+          "key": "A",
+          "label": "Leave the drawing as it is",
+          "cost": 0,
+          "costNote": null,
+          "today": "No extra fee or delay.",
+          "later": "The tank exists, but the details live mainly in someone’s memory.",
+          "img": null,
+          "eff": {
+            "acc": 0
+          }
+        },
+        {
+          "key": "B",
+          "label": "Add the septic tank to the design",
+          "cost": 15000,
+          "costNote": null,
+          "today": "More drawings and coordination.",
+          "later": "Someone can refer back to what was intended.",
+          "img": null,
+          "eff": {
+            "acc": 1
+          }
+        },
+        {
+          "key": "C",
+          "label": "Have the technical details independently checked",
+          "cost": 30000,
+          "costNote": null,
+          "today": "More cost, and another person to coordinate.",
+          "later": "A clearer technical record, checked by the appropriate registered professional for your jurisdiction.",
+          "img": null,
+          "eff": {
+            "acc": 2
+          }
+        }
+      ]
+    },
+    {
+      "title": "One last question before you move in",
+      "prompt": "The house is finished. The tank is underground. The yard looks good. Nobody is asking about it.",
+      "reallyAbout": "Who checks the sanitation system before the people who built it disappear?",
+      "why": null,
+      "options": [
+        {
+          "key": "A",
+          "label": "Move in",
+          "cost": 0,
+          "costNote": null,
+          "today": "You get the keys.",
+          "later": "The septic tank becomes someone else’s problem — until it isn’t.",
+          "img": null,
+          "eff": {
+            "acc": 0
+          }
+        },
+        {
+          "key": "B",
+          "label": "Do one final sanitation check",
+          "cost": 15000,
+          "costNote": "₹10,000–₹20,000",
+          "today": "You delay the move and spend a little more.",
+          "later": "A problem invisible from the living room may still be caught while the house is new.",
+          "img": null,
+          "eff": {
+            "acc": 2
+          }
+        }
+      ]
+    }
+  ],
+  "years": {
+    "items": [
+      [
+        "Year 1",
+        "The yard settles."
+      ],
+      [
+        "Year 3",
+        "The first smell appears after heavy rain."
+      ],
+      [
+        "Year 7",
+        "The bathrooms are retiled."
+      ],
+      [
+        "Year 11",
+        "Your daughter’s wedding fills the house."
+      ],
+      [
+        "Year 16",
+        "The septic tank needs emptying."
+      ],
+      [
+        "Year 22",
+        "The downstairs toilet backs up."
+      ]
+    ],
+    "arrival": "A desludging operator arrives. He looks at the tank. He looks at the access. He looks at the truck.",
+    "quote": "How am I supposed to do this?",
+    "cta": "See what you built",
+    "banner": null
+  },
+  "reveal": {
+    "header1": "YOUR HOUSE CREATED A JOB.",
+    "header2": "The question is whether it created a safe one.",
+    "states": {
+      "safe": {
+        "tag": "SAFE TO MAINTAIN",
+        "body": "The tank can be reached without breaking the structure. The approach is workable. There is ventilation and a defined disposal arrangement. The worker does not need to enter the tank.",
+        "headline": "You won.",
+        "sub": "Not because you picked the most expensive options — because you made the future maintenance job possible to do safely."
+      },
+      "difficult": {
+        "tag": "DIFFICULT TO MAINTAIN",
+        "body": "The worker can complete the job, but the tank is awkward to reach, poorly documented, or hard to open. The system has pushed risk onto the person doing the work.",
+        "headline": "You didn’t lose.",
+        "sub": "But you left someone else to absorb the cost of your decisions."
+      },
+      "unsafe": {
+        "tag": "UNSAFE TO MAINTAIN",
+        "body": "The combination of access, design, ventilation, location and deterioration creates conditions in which safe desludging is difficult or impossible. The worker is pressured to improvise.",
+        "headline": "This is where the system breaks.",
+        "sub": "Not at the septic tank — at the point where someone’s job becomes more dangerous than the house owner’s problem."
+      }
+    },
+    "worker": {
+      "safe": "The operator brings the truck to the access point, lifts the covers, and runs the suction line into the chambers from outside. Thirty-five minutes, and he is gone. He never has to put any part of himself into the tank.",
+      "difficult": "The operator gets it done, but not easily — reaching the tank, working through a narrow opening, clearing what the design let settle. He improvises. It takes longer than it should, and some of the risk the house avoided has quietly become his.",
+      "unsafe": "There is no way to empty this tank from outside it. To finish the job, the operator has to open the finished surface, work through whatever gap he can make, and get down close to — or into — the tank.",
+      "escalate": "With no ventilation, the air inside a tank closed for years is not just foul — it is dangerous. These are the exact conditions in which desludging workers are overcome, and in which, every year across the country, some do not come back out. Nothing here names a single cause. That is the point: the danger was built in long ago, by ordinary decisions, and nobody was ever responsible for catching it."
+    },
+    "imgSafe": null,
+    "imgDifficult": null,
+    "imgUnsafe": null,
+    "whyTitle": "WHY",
+    "whyNote": "Four things decided the job. No single choice set them — combinations did.",
+    "thoughtTitle": "WHAT YOU THOUGHT YOU WERE DECIDING",
+    "thoughtRows": [
+      [
+        "Who builds my house?",
+        "Who holds the decisions together?"
+      ],
+      [
+        "Where should I hide the septic tank?",
+        "Can it be reached for maintenance?"
+      ],
+      [
+        "Which tank is cheapest?",
+        "How will solids and liquid behave over time?"
+      ],
+      [
+        "How should I finish the yard?",
+        "Can the tank be opened without breaking things?"
+      ],
+      [
+        "Should I hide the vent?",
+        "Where will the gases go?"
+      ],
+      [
+        "Where should the outlet go?",
+        "Where will the effluent end up?"
+      ],
+      [
+        "Do I need more drawings?",
+        "Is anyone accountable for the sanitation design?"
+      ],
+      [
+        "Can I move in?",
+        "Has anyone checked the system before responsibility disappears?"
+      ]
+    ],
+    "trailTitle": "YOUR DECISION TRAIL",
+    "matteredTitle": "THE DECISIONS THAT MATTERED MOST",
+    "matteredDims": [
+      [
+        "Access",
+        "What the worker could physically reach."
+      ],
+      [
+        "Maintainability",
+        "Whether the system could be emptied without dangerous improvisation."
+      ],
+      [
+        "Accountability",
+        "Whether anyone was responsible for designing and checking the system."
+      ]
+    ],
+    "didRightTitle": "WHAT YOU DID RIGHT",
+    "didRight": [
+      [
+        "You designed for the future.",
+        "You considered the person who would maintain the system, not only the people who would live in the house."
+      ],
+      [
+        "You accepted a visible trade-off.",
+        "You gave up some money, space or aesthetic neatness to make maintenance possible."
+      ],
+      [
+        "You created accountability.",
+        "Someone had to think about the sanitation system before it disappeared underground."
+      ]
+    ],
+    "brokeTitle": "WHERE THE SYSTEM BROKE",
+    "brokeIntro": "The homeowner was not the only actor. Each one made a reasonable decision within what they could see.",
+    "chain": [
+      [
+        "HOMEOWNER",
+        "decides what matters"
+      ],
+      [
+        "DESIGNER / ENGINEER",
+        "translates decisions into drawings"
+      ],
+      [
+        "BUILDER / MAESTRI",
+        "turns drawings into a physical tank"
+      ],
+      [
+        "APPROVAL / INSPECTION",
+        "may or may not see the sanitation details"
+      ],
+      [
+        "FUTURE HOUSEHOLD",
+        "forgets what was built"
+      ],
+      [
+        "DESLUDGING OPERATOR",
+        "inherits the physical reality"
+      ]
+    ],
+    "finalTitle": "Who was this house designed for?",
+    "finalBody": "The family who lived in it? Or the worker who would eventually have to maintain it?",
+    "motifPayoff": "The worker was never in the room when these decisions were made. But the consequences were. This was the person your decisions were designing for.",
+    "oped": {
+      "label": "Read the field note",
+      "url": "",
+      "note": "A longer piece on the people upstream of the tank — where these choices are really made, and how they might be caught."
+    },
+    "credits": "SANMAN · eGov Foundation. Composite scenario from field interviews in Karnataka and Tamil Nadu. Sanitation-engineering references: CPHEEO on-site sanitation guidance and IS 2470. Professional-role and approval requirements vary by jurisdiction and are pending expert validation."
+  }
+}
